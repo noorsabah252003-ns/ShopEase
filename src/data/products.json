@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "audio",
+    "price": 129.99,
+    "image": "/images/headphones.svg",
+    "description": "Over-ear Bluetooth headphones with active noise cancelling and 30 hours of battery life."
+  },
+  {
+    "id": 2,
+    "name": "True Wireless Earbuds",
+    "category": "audio",
+    "price": 79.99,
+    "image": "/images/earbuds.svg",
+    "description": "Compact earbuds with touch controls and a pocket-sized charging case."
+  },
+  {
+    "id": 3,
+    "name": "Portable Bluetooth Speaker",
+    "category": "audio",
+    "price": 59.5,
+    "image": "/images/speaker.svg",
+    "description": "Splash-resistant speaker with deep bass and 12 hours of playback."
+  },
+  {
+    "id": 4,
+    "name": "USB Podcast Microphone",
+    "category": "audio",
+    "price": 94.0,
+    "image": "/images/mic.svg",
+    "description": "Plug-and-play condenser microphone for calls, streaming and recording."
+  },
+  {
+    "id": 5,
+    "name": "Ergonomic Mouse",
+    "category": "accessories",
+    "price": 34.99,
+    "image": "/images/mouse.svg",
+    "description": "Silent wireless mouse shaped to reduce wrist strain during long sessions."
+  },
+  {
+    "id": 6,
+    "name": "Mechanical Keyboard",
+    "category": "accessories",
+    "price": 89.99,
+    "image": "/images/keyboard.svg",
+    "description": "Compact keyboard with tactile switches and white backlighting."
+  },
+  {
+    "id": 7,
+    "name": "7-in-1 USB-C Hub",
+    "category": "accessories",
+    "price": 45.0,
+    "image": "/images/hub.svg",
+    "description": "Adds HDMI, USB 3.0, SD card and pass-through charging to your laptop."
+  },
+  {
+    "id": 8,
+    "name": "Aluminium Laptop Stand",
+    "category": "accessories",
+    "price": 29.99,
+    "image": "/images/stand.svg",
+    "description": "Raises your screen to eye level and folds flat for travel."
+  },
+  {
+    "id": 9,
+    "name": "Smart Watch Pro",
+    "category": "wearables",
+    "price": 199.99,
+    "image": "/images/watch.svg",
+    "description": "Heart-rate tracking, GPS and notifications on a bright always-on display."
+  },
+  {
+    "id": 10,
+    "name": "Fitness Band",
+    "category": "wearables",
+    "price": 39.99,
+    "image": "/images/band.svg",
+    "description": "Lightweight tracker for steps and sleep with week-long battery life."
+  },
+  {
+    "id": 11,
+    "name": "Smart Ring",
+    "category": "wearables",
+    "price": 149.0,
+    "image": "/images/ring.svg",
+    "description": "Discreet titanium ring that tracks sleep and daily activity."
+  },
+  {
+    "id": 12,
+    "name": "Audio Smart Glasses",
+    "category": "wearables",
+    "price": 119.0,
+    "image": "/images/glasses.svg",
+    "description": "Everyday frames with open-ear speakers and a built-in microphone."
+  },
+  {
+    "id": 13,
+    "name": "Smart LED Bulb",
+    "category": "smart home",
+    "price": 14.99,
+    "image": "/images/bulb.svg",
+    "description": "Dimmable colour bulb you can control from your phone."
+  },
+  {
+    "id": 14,
+    "name": "Wi-Fi Smart Plug",
+    "category": "smart home",
+    "price": 12.5,
+    "image": "/images/plug.svg",
+    "description": "Schedule lamps and appliances remotely."
+  },
+  {
+    "id": 15,
+    "name": "Indoor Security Camera",
+    "category": "smart home",
+    "price": 49.99,
+    "image": "/images/camera.svg",
+    "description": "1080p camera with night vision, motion alerts and two-way audio."
+  },
+  {
+    "id": 16,
+    "name": "Wireless Charging Pad",
+    "category": "accessories",
+    "price": 24.99,
+    "image": "/images/charger.svg",
+    "description": "Slim 15W pad that charges compatible phones without a cable."
+  }
+]
