@@ -55,4 +55,4 @@ public/images/  product illustrations (SVG)
 
 `vercel.json` and `public/_redirects` make page refreshes work on both.
 
-**Live URL:shopease-zeta-nine.vercel.app
+**Live URL:** https://shopease-zeta-nine.vercel.app/
